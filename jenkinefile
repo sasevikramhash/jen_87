@@ -1,0 +1,23 @@
+pipeline{
+   agent any
+   
+   stages{
+    stage('Build'){
+     steps{
+      echo 'Building_done'
+     }
+    }
+    stages{
+     stage('Build'){
+     steps{
+      echo 'Building_done'
+     }
+    }
+    stages{
+     stage('Build'){
+     steps{
+      echo 'Building_done'
+     }
+    }
+   }
+}
