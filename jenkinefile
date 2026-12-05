@@ -8,15 +8,15 @@ pipeline{
      }
     }
     stages{
-     stage('Build'){
+     stage('Test'){
      steps{
-      echo 'Building_done'
+      echo 'Testing_done'
      }
     }
     stages{
-     stage('Build'){
+     stage('Deploy'){
      steps{
-      echo 'Building_done'
+      echo 'Deploying_done'
      }
     }
    }
