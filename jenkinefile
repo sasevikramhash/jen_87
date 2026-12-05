@@ -7,16 +7,14 @@ pipeline{
       echo 'Building_done'
      }
     }
-    stages{
-     stage('Test'){
+    stage('Test'){
      steps{
       echo 'Testing_done'
-     }
+     }    
     }
-    stages{
-     stage('Deploy'){
-      steps{
-      echo 'Deploying_done'
+    stage('Deploy'){
+     steps{
+      echo 'Deploing_done'
      }
     }
    }
